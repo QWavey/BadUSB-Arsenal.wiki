@@ -1,7 +1,6 @@
 SD Card Structure:
 
 ```text
-SDCARD_ESPGUARD/
 ├── languages/
 │ ├── en.json
 │ ├── de.json
