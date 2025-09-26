@@ -33,9 +33,9 @@
 | Feature                   | Command Example                     | Description                |
 | ------------------------- | ----------------------------------- | -------------------------- |
 | **Conditional Execution** | `IF_PRESENT SSID="MyWiFi"`          | Runs only if SSID found    |
-|                           | `IF_NOTPRESENT SSID="Guest"`        | Runs if SSID not found     |
+| **Conditional Execution** | `IF_NOTPRESENT SSID="Guest"`        | Runs if SSID not found     |
 | **Hold Keys**             | `HOLD SHIFT 10`                     | Hold SHIFT for 10s         |
-|                           | `HOLD_TILL_STRING`                  | Hold until next STRING     |
+| **Hold Keys**             | `HOLD_TILL_STRING`                  | Hold until next STRING     |
 | **Rowed Payloads**        | `BEGIN_ROWER … END_ROWER`           | Chain multiple payloads    |
 | **Math Ops**              | `VAR1=5` + `VAR2=3` → `VAR1+VAR2=8` | Supports + - × ÷           |
 | **Variables**             | `VAR myVar=Hello`                   | Define and reuse variables |
