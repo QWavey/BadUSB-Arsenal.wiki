@@ -9,7 +9,9 @@
 | `LOCALE`       | `LOCALE DE`           | Switches keyboard layout       |
 | `KEYCODE`      | `KEYCODE 0x02 0x04`   | Sends HID keycodes             |
 | `LED`          | `LED 40 20 10`        | Sets RGB color                 |
-✅ Modifier & Special Keys| Command       | Aliases      | Description  |
+
+✅ Modifier & Special Keys
+| Command       | Aliases      | Description  |
 | ------------- | ------------ | ------------ |
 | `CTRL`        | `CONTROL`    | Control key  |
 | `SHIFT`       | -            | Shift key    |
@@ -26,7 +28,6 @@
 | `CAPSLOCK`    | -            | Caps Lock    |
 | `NUMLOCK`     | -            | Num Lock     |
 | `PRINTSCREEN` | -            | Print Screen |
-
 
 ✅ Advanced Features
 | Feature                   | Command Example                     | Description                |
