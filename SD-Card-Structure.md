@@ -2,21 +2,21 @@ SD Card Structure:
 
 `SDCARD_ESPGUARD/`
 
-`├── languages/`
+``├── languages/``
 
-`│   ├── en.json`
+``│   ├── en.json``
 
-`│   ├── de.json`
+``│   ├── de.json``
 
-`│   └── ...`
+``│   └── ...``
 
-`├── syntaxes/`
+``├── syntaxes/``
 
-`│   └── syntaxes.json`
+``│   └── syntaxes.json``
 
-`└── scripts/`
+``└── scripts/``
 
-    `└── index.html`
+``└── index.html``
 
 
 
