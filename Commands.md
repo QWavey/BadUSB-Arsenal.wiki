@@ -36,7 +36,7 @@
 | **Conditional Execution** | `IF_NOTPRESENT SSID="Guest"`        | Runs if SSID not found     |
 | **Hold Keys**             | `HOLD SHIFT 10`                     | Hold SHIFT for 10s         |
 | **Hold Keys**             | `HOLD_TILL_STRING`                  | Hold until next STRING     |
-| **Rowed Payloads**        | `BEGIN_ROWER … END_ROWER`           | Chain multiple payloads    |
+| **Rowed Payloads**        | `BEGIN_ROWER … END_ROWER`           | Chain .txt     payloads    |
 | **Math Ops**              | `VAR1=5` + `VAR2=3` → `VAR1+VAR2=8` | Supports + - × ÷           |
 | **Variables**             | `VAR myVar=Hello`                   | Define and reuse variables |
 | **Self-Destruct**         | `SELFDESTRUCT password`             | Erases firmware            |
