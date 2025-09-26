@@ -6,7 +6,7 @@ You need to connect to the ESP over the WiFi. It will host one AP with an Passwo
 | `Password` | `987654321` |
 
 
-After you connected head over to : **192.168.4.1**
+After you connected head over to : **192.168.4.1**.
 In the Settings tab you see:
 |                       Option | Description                                      |
 | ---------------------------: | :----------------------------------------------- |
