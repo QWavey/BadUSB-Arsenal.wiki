@@ -1,14 +1,16 @@
 SD Card Structure:
 
+```text
 SDCARD_ESPGUARD/
 ├── languages/
-│   ├── en.json
-│   ├── de.json
-│   └── ...
+│ ├── en.json
+│ ├── de.json
+│ └── ...
 ├── syntaxes/
-│   └── syntaxes.json
+│ └── syntaxes.json
 └── scripts/
-    └── index.html
+└── index.html
+```
 
 
 
