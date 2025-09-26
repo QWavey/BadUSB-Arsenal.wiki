@@ -13,6 +13,7 @@ SDCARD_ESPGUARD/
 
 
 
+
 |              Folder/File | Description                              |
 | -----------------------: | :--------------------------------------- |
 |             `languages/` | Keyboard layout JSON files               |
