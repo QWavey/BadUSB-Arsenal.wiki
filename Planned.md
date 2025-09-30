@@ -1,18 +1,100 @@
+Planned Features
+
+This page outlines planned commands and functionality for our file and script management system.
+
+File Selection Commands
+USE_FILE /path/to/file
+
+Selects a single file and makes it "ready to use".
+
+Current Example:
+
 USE_FILE /scripts/script.txt
 
-selects script.txt in the scripts Folder. It doesnt do anything yet but makes the file "Ready to use".
-Also we want another command.  We want, that we can use an file from the SD Card and upload it or use it somehere later. Example:
 
-USE_FILE /(Directory) OR : USE_FILES (many files)
+Selects script.txt in the scripts folder. Currently, this does not perform any action but prepares the file for later operations.
 
-EXAMPLE:
+USE_FILES /path/to/files
 
-USE_FILE /scripts/script.txt
-COPY_FILE (without the path it would copy the selected file. With the path: COPY_FILE /scripts/script.txt It would copy the file somewhere)
-CUT_FILE (without the path it would copy the selected file. With the path: CUT_FILE /scripts/script.txt It would cut the file somewhere. "paste it somewhere and then delete the file off the SD Card")
-PASTE_FILE (pastes the cutten or copied file
+Select multiple files at once. Can be used with files from the SD Card or internal storage.
 
+Example:
+
+USE_FILES /scripts/script1.txt /scripts/script2.txt
+
+
+Selects multiple files to be used later.
+
+File Operations
+COPY_FILE [path]
+
+Copies a file.
+
+Without a path: copies the currently selected file.
+
+With a path: copies a specific file.
+
+Example:
+
+COPY_FILE
+COPY_FILE /scripts/script.txt
+
+CUT_FILE [path]
+
+Cuts a file (prepares it to be moved).
+
+Without a path: cuts the currently selected file.
+
+With a path: cuts a specific file.
+
+Example:
+
+CUT_FILE
+CUT_FILE /scripts/script.txt
+
+PASTE_FILE
+
+Pastes a previously copied or cut file to the current directory.
+
+Example:
+
+PASTE_FILE
+
+Internet Commands
 JOIN_INTERNET SSID="" PASSWORD=""
+
+Connects to a Wi-Fi network.
+
+Example:
+
+JOIN_INTERNET SSID="MyWiFi" PASSWORD="securepassword"
+
 LEAVE_INTERNET
 
-Also an "run script" besides an script under the script tab. the "run script" shouldnt be just written there but it should be an running bunny emoji. 🐇
+Disconnects from the current Wi-Fi network.
+
+Example:
+
+LEAVE_INTERNET
+
+Script Execution
+Running Scripts
+
+Scripts can be executed from the Scripts tab.
+
+New Planned Feature:
+Add a “run script” button represented by a running bunny emoji 🐇.
+
+The bunny emoji should indicate that the script is currently running.
+
+Example (UI idea):
+
+🐇 Run Script
+
+Notes
+
+All file commands should support both SD Card and internal storage paths.
+
+Selected files should persist for operations like copy, cut, and paste.
+
+Future UI enhancements will include visual indicators for selected files and running scripts.
