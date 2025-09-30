@@ -2,6 +2,11 @@ Planned Features
 
 This page outlines planned commands and functionality for our file and script management system.
 
+OS Detection Ideas:
+
+DETECT_OS putted in variables to use later. Or in if statements (IF DETECT_OS == ANDROID , ELSE: ) etc
+
+
 File Selection Commands
 `USE_FILE /path/to/file`
 
