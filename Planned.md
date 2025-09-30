@@ -3,30 +3,30 @@ Planned Features
 This page outlines planned commands and functionality for our file and script management system.
 
 File Selection Commands
-USE_FILE /path/to/file
+`USE_FILE /path/to/file`
 
 Selects a single file and makes it "ready to use".
 
 Current Example:
 
-USE_FILE /scripts/script.txt
+`USE_FILE /scripts/script.txt`
 
 
 Selects script.txt in the scripts folder. Currently, this does not perform any action but prepares the file for later operations.
 
-USE_FILES /path/to/files
+`USE_FILES /path/to/files`
 
 Select multiple files at once. Can be used with files from the SD Card or internal storage.
 
 Example:
 
-USE_FILES /scripts/script1.txt /scripts/script2.txt
+`USE_FILES /scripts/script1.txt /scripts/script2.txt`
 
 
 Selects multiple files to be used later.
 
 File Operations
-COPY_FILE [path]
+`COPY_FILE [path]`
 
 Copies a file.
 
@@ -36,10 +36,10 @@ With a path: copies a specific file.
 
 Example:
 
-COPY_FILE
-COPY_FILE /scripts/script.txt
+`COPY_FILE`
+`COPY_FILE /scripts/script.txt`
 
-CUT_FILE [path]
+`CUT_FILE [path]`
 
 Cuts a file (prepares it to be moved).
 
@@ -49,36 +49,35 @@ With a path: cuts a specific file.
 
 Example:
 
-CUT_FILE
-CUT_FILE /scripts/script.txt
+`CUT_FILE`
+`CUT_FILE /scripts/script.txt`
 
-PASTE_FILE
+`PASTE_FILE`
 
 Pastes a previously copied or cut file to the current directory.
 
 Example:
 
-PASTE_FILE
+`PASTE_FILE`
 
 Internet Commands
-JOIN_INTERNET SSID="" PASSWORD=""
+`JOIN_INTERNET SSID="" PASSWORD=""`
 
 Connects to a Wi-Fi network.
 
 Example:
 
-JOIN_INTERNET SSID="MyWiFi" PASSWORD="securepassword"
+`JOIN_INTERNET SSID="MyWiFi" PASSWORD="securepassword"`
 
-LEAVE_INTERNET
+`LEAVE_INTERNET`
 
 Disconnects from the current Wi-Fi network.
 
 Example:
 
-LEAVE_INTERNET
+`LEAVE_INTERNET`
 
-Script Execution
-Running Scripts
+
 
 Scripts can be executed from the Scripts tab.
 
@@ -91,7 +90,7 @@ Example (UI idea):
 
 🐇 Run Script
 
-Notes
+**Notes**
 
 All file commands should support both SD Card and internal storage paths.
 
