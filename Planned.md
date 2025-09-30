@@ -26,9 +26,7 @@ Example:
 Selects multiple files to be used later.
 
 File Operations
-`COPY_FILE [path]`
-
-Copies a file.
+`COPY_FILE [path]` Copies a file.
 
 Without a path: copies the currently selected file.
 
