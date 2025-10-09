@@ -100,7 +100,19 @@ These variables can be used to trigger actions based on client connectivity stat
 | **Example Output** | `ProductName    REG_SZ    Windows 10 Home` | — |
 
 ---
+| Command                 | Example                                                                                                                                      | Description / Notes                                                                                                        |
+| ----------------------- | -------------------------------------------------------------------------------------------------------------------------------------------- | -------------------------------------------------------------------------------------------------------------------------- |
+| **GET_TIME**            | `GET_TIME de`                                                                                                                                | Retrieves current time from an NTP/time server for the specified region (e.g., "de" for Germany). Supports 24-hour format. |
+| **RUN_AT_TIME**         | `RUN_AT_TIME = 1PM, de` <br> `RUN_AT_TIME = 1PM 10, de` <br> `RUN_AT_TIME = 20:00`                                                           | Schedules execution of commands at a specific time. Accepts regional time zones.                                           |
+| **VAR Time = GET_TIME** | `VAR Time = GET_TIME de` <br> `STRING Time`                                                                                                  | Stores current time in a variable for later use.                                                                           |
+| **GET_DAY**             | `GET_DAY de`                                                                                                                                 | Retrieves the current day of the week for the specified region.                                                            |
+| **RUN_AT_DAY**          | `RUN_AT_DAY = monday` <br> `RUN_AT_TIME = 13:30, de`                                                                                         | Executes commands on a specific day and optionally at a specific time.                                                     |
+| **RUN_WHEN_WIFI**       | `RUN_WHEN_WIFI = "SSID" IS_ONLINE` <br> `STRING RUN_WHEN_WIFI is Online!` <br> `RUN_WHEN_WIFI = "SSID" IS_OFFLINE`                           | Triggers commands when a specific WiFi network is online or offline.                                                       |
+| **WAIT_FOR_EVENT**      | `WAIT_FOR_EVENT = USB_CONNECTED` <br> `STRING USB is connected!` <br> `WAIT_FOR_EVENT = USB_DISCONNECTED` <br> `STRING USB is disconnected!` | Pauses execution until a specific system event occurs (USB connection/disconnection).                                      |
+| **HTTP_REQUEST**        | `HTTP_REQUEST = "http://example.com/api"`                                                                                                    | Sends an HTTP GET request to the specified URL. **Requires WiFi connection.**                                              |
+| **HTTPS_REQUEST**       | `HTTPS_REQUEST = "https://example.com/api"`                                                                                                  | Sends an HTTPS GET request to the specified URL. **Requires WiFi connection.**                                             |
 
+---
 
 | Command           | Example                                                           | Description                                                       |
 | ----------------- | ----------------------------------------------------------------- | --------------------------------------------------------------|
