@@ -1,3 +1,8 @@
+# NOTE:
+ALL COMMANDS WITH "✅" ARE COMPLETED AND INTEGRATED IN THE SCRIPT. THE REST NOT.
+
+
+
 ✅ Basic Functions
 | Command        | Example               | Description                    |
 | -------------- | --------------------- | ------------------------------ |
