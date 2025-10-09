@@ -99,6 +99,7 @@ These variables can be used to trigger actions based on client connectivity stat
 | 4 | `IF_DETECT_OS_INCLUDES = "Linux"` → `STRING This is a Linux device` | Detects and prints if it’s a Linux system. |
 | **Example Output** | `ProductName    REG_SZ    Windows 10 Home` | — |
 
+---
 
 
 | Command           | Example                                                           | Description                                                       |
