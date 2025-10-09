@@ -99,3 +99,12 @@ These variables can be used to trigger actions based on client connectivity stat
 | 4 | `IF_DETECT_OS_INCLUDES = "Linux"` → `STRING This is a Linux device` | Detects and prints if it’s a Linux system. |
 | **Example Output** | `ProductName    REG_SZ    Windows 10 Home` | — |
 
+
+
+| Command           | Example                                                           | Description                                                       |
+| ----------------- | ----------------------------------------------------------------- | ----------------------------------------------------------------- |
+| **SHUTDOWN**      | `SHUTDOWN 10`                                                     | Shuts down the device in 10 seconds.                              |
+| **REBOOT**        | `REBOOT NOW`                                                      | Reboots the device immediately.                                   |
+| **PING**          | `PING 8.8.8.8`                                                    | Pings a host to check connectivity. **Requires WiFi connection.** |
+| **DOWNLOAD_FILE** | `DOWNLOAD_FILE https://example.com/file.txt`                      | Downloads a file from the internet. **Requires WiFi connection.** |
+| **UPLOAD_FILE**   | `UPLOAD_FILE FILE_DIR_ON_SD DIRECT_UPLOAD_FIELD_URL_TO_UPLOAD_TO` | Uploads a file to a server. **Requires WiFi connection.**         |
