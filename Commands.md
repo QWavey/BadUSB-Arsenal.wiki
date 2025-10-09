@@ -40,3 +40,49 @@
 | **Math Ops**              | `VAR1=5` + `VAR2=3` → `VAR1+VAR2=8` | Supports + - × ÷           |
 | **Variables**             | `VAR myVar=Hello`                   | Define and reuse variables |
 | **Self-Destruct**         | `SELFDESTRUCT password`             | Erases firmware            |
+
+
+## WiFi Automation
+
+These variables control WiFi behavior based on the presence of a specific SSID.
+
+| Variable | Description |
+|----------|-------------|
+| `WIFI_OFF_WHEN_WIFI="SSID" IS_ONLINE` | Turn WiFi off when the specified SSID is online. |
+| `WIFI_OFF_WHEN_WIFI="SSID" IS_OFFLINE` | Turn WiFi off when the specified SSID is offline. |
+| `WIFI_ON_WHEN_WIFI="SSID" IS_ONLINE` | Turn WiFi on when the specified SSID is online. |
+| `WIFI_ON_WHEN_WIFI="SSID" IS_OFFLINE` | Turn WiFi on when the specified SSID is offline. |
+
+---
+
+## Bluetooth Automation
+
+These variables control Bluetooth behavior based on the presence of a specific SSID.
+
+| Variable | Description |
+|----------|-------------|
+| `BLUETOOTH_OFF_WHEN_WIFI="SSID" IS_ONLINE` | Turn Bluetooth off when the specified SSID is online. |
+| `BLUETOOTH_OFF_WHEN_WIFI="SSID" IS_OFFLINE` | Turn Bluetooth off when the specified SSID is offline. |
+| `BLUETOOTH_ON_WHEN_WIFI="SSID" IS_ONLINE` | Turn Bluetooth on when the specified SSID is online. |
+| `BLUETOOTH_ON_WHEN_WIFI="SSID" IS_OFFLINE` | Turn Bluetooth on when the specified SSID is offline. |
+
+---
+
+## Client Connection Triggers
+
+These variables can be used to trigger actions based on client connectivity status for WiFi or Bluetooth.
+
+| Variable | Description |
+|----------|-------------|
+| `IF_CLIENT_CONNECTED_BLUETOOTH` | Trigger action when a client connects via Bluetooth. |
+| `IF_CLIENT_CONNECTED_WIFI` | Trigger action when a client connects via WiFi. |
+| `IF_CLIENT_DISCONNECTED_WIFI` | Trigger action when a client disconnects from WiFi. |
+| `IF_CLIENT_DISCONNECTED_BLUETOOTH` | Trigger action when a client disconnects from Bluetooth. |
+| `IF_CLIENT_CONNECTED` | Trigger action when a client connects (generic). |
+| `IF_CLIENT_DISCONNECTED` | Trigger action when a client disconnects (generic). |
+| `IF_CLIENT_CONNECTED_DISCONNECTED` | Trigger action on any connection/disconnection event. |
+| `IF_CLIENT_CONNECTED_DISCONNECTED_BLUETOOTH` | Trigger action on Bluetooth connection/disconnection. |
+| `IF_CLIENT_CONNECTED_DISCONNECTED_WIFI` | Trigger action on WiFi connection/disconnection. |
+
+---
+
