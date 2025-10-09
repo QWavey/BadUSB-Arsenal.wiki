@@ -102,9 +102,9 @@ These variables can be used to trigger actions based on client connectivity stat
 
 
 | Command           | Example                                                           | Description                                                       |
-| ----------------- | ----------------------------------------------------------------- | ----------------------------------------------------------------- |
-| **SHUTDOWN**      | `SHUTDOWN 10`                                                     | Shuts down the device in 10 seconds.                              |
-| **REBOOT**        | `REBOOT NOW`                                                      | Reboots the device immediately.                                   |
+| ----------------- | ----------------------------------------------------------------- | --------------------------------------------------------------|
+| **SHUTDOWN**      | `SHUTDOWN 1000`                                                   | Shuts down the device in 1 second.                              |
+| **REBOOT**        | `REBOOT NOW / REBOOT 1000`                                        | Reboots the device immediately / in 1 second.                                   |
 | **PING**          | `PING 8.8.8.8`                                                    | Pings a host to check connectivity. **Requires WiFi connection.** |
 | **DOWNLOAD_FILE** | `DOWNLOAD_FILE https://example.com/file.txt`                      | Downloads a file from the internet. **Requires WiFi connection.** |
-| **UPLOAD_FILE**   | `UPLOAD_FILE FILE_DIR_ON_SD DIRECT_UPLOAD_FIELD_URL_TO_UPLOAD_TO` | Uploads a file to a server. **Requires WiFi connection.**         |
+| **UPLOAD_FILE**   | `UPLOAD_FILE FILE_DIR_ON_SD DIRECT_UPLOAD_FIELD_URL_TO_UPLOAD_TO` | Uploads a file to a server. **Requires WiFi connection.**     |
