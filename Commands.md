@@ -90,7 +90,7 @@ These variables can be used to trigger actions based on client connectivity stat
 | `IF_CLIENT_CONNECTED_DISCONNECTED_WIFI` | Trigger action on WiFi connection/disconnection. |
 
 ---
-
+# OS_DETECTION
 | Step | Command / Code | Description / Output |
 |------|----------------|----------------------|
 | 1 | `VAR DETECT_OS = cmd /c reg query "HKLM\SOFTWARE\Microsoft\Windows NT\CurrentVersion" /v ProductName \| find "ProductName" \| clip` | Detects the Windows Product Name and copies it to the Clipboard. |
@@ -99,7 +99,11 @@ These variables can be used to trigger actions based on client connectivity stat
 | 4 | `IF_DETECT_OS_INCLUDES = "Linux"` → `STRING This is a Linux device` | Detects and prints if it’s a Linux system. |
 | **Example Output** | `ProductName    REG_SZ    Windows 10 Home` | — |
 
+
+
 ---
+
+# Automation, Time, Events, and Network
 | Command                 | Example                                                                                                                                      | Description / Notes                                                                                                        |
 | ----------------------- | -------------------------------------------------------------------------------------------------------------------------------------------- | -------------------------------------------------------------------------------------------------------------------------- |
 | **GET_TIME**            | `GET_TIME de`                                                                                                                                | Retrieves current time from an NTP/time server for the specified region (e.g., "de" for Germany). Supports 24-hour format. |
@@ -113,7 +117,7 @@ These variables can be used to trigger actions based on client connectivity stat
 | **HTTPS_REQUEST**       | `HTTPS_REQUEST = "https://example.com/api"`                                                                                                  | Sends an HTTPS GET request to the specified URL. **Requires WiFi connection.**                                             |
 
 ---
-
+# Specific Commands
 | Command           | Example                                                           | Description                                                       |
 | ----------------- | ----------------------------------------------------------------- | --------------------------------------------------------------|
 | **SHUTDOWN**      | `SHUTDOWN 1000`                                                   | Shuts down the device in 1 second.                              |
