@@ -91,3 +91,12 @@ These variables can be used to trigger actions based on client connectivity stat
 
 ---
 
+| Step | Command / Code | Description / Output |
+|------|----------------|----------------------|
+| 1 | `cmd /c reg query "HKLM\SOFTWARE\Microsoft\Windows NT\CurrentVersion" /v ProductName \| find "ProductName" \| clip` | Copies the Windows Product Name to the Clipboard. |
+| 2 | `VAR Name = DETECT_OS` | Stores the Clipboard content into a variable called `Name`. |
+| 3 | `STRING Name` | Prints the copied string (OS information). |
+| 4 | `IF_Name_INCLUDES = "Windows"` → `STRING This is a Windows device` | Detects and prints if it’s a Windows system. |
+| 5 | `IF_Name_INCLUDES = "Linux"` → `STRING This is a Linux device` | Detects and prints if it’s a Linux system. |
+| **Example Output (Windows)** | `ProductName    REG_SZ    Windows 10 Home` | — |
+
