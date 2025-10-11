@@ -141,7 +141,7 @@ These variables can be used to trigger actions based on client connectivity stat
 | 13       | `ENTER`                                             | Again, simulates pressing **Enter** (e.g., to confirm or move to a new line).                                                                                                                                   |
 | 14       | `ENDIF`                                             | Marks the **end of the IF statement**.                                                                                                                                                                          |
 
-EXAMPLE:
+# EXAMPLE:
 
 ```VAR prefix="ID-"
 VAR start=0
