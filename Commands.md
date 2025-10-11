@@ -160,3 +160,17 @@ ENDIF
 ```
 
 ANOTHER IDEA: BLUETOOTH DEVICE DETECTION (DETECT WHEN AN BLEUTOOTH DEVICE IS ONLINE)
+
+| Command        | Example                           | Description                                        |
+| -------------- | --------------------------------- | -------------------------------------------------- |
+| DETECT_FACE    | DETECT_FACE                       | Trigger when a face is detected via camera module. |
+| DETECT_ARM     | DETECT_ARM                        | Trigger when a arm is detected via camera module.  |
+| DETECT_LEG     | DETECT_LEG                        | Trigger when a leg is detected via camera module.  |
+| DETECT_HAND    | DETECT_HAND                       | Trigger when a leg is detected via camera module.  |
+| DETECT_KEYWORD | DETECT_KEYWORD "Start" or anything| Voice trigger for ESP with mic module.             |
+| CLASSIFY_IMAGE | CLASSIFY_IMAGE FILE="img.jpg"     | Run lightweight ML model on an image.              |
+| REPEAT_UNTIL   | REPEAT_UNTIL VAR Hello = True     | Repeat actions until a condition is met.           |
+| DISPLAY_MSG    | DISPLAY_MSG CONTENT="Hello!"      | Show text on attached display.                     |
+| DISPLAY_IMAGE  | DISPLAY_IMAGE CONTENT="Hello.png" | Show an image on attached display.                 |
+| DISPLAY_VIDEO  | DISPLAY_VIDEO CONTENT="Hello.mp4" | Show a video on attached display.                  |
+| PLAY_MUSIC     | PLAY_MUSIC="sound.mp3"            | Play a music file.                                 |
