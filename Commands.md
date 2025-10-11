@@ -126,6 +126,38 @@ These variables can be used to trigger actions based on client connectivity stat
 | **DOWNLOAD_FILE** | `DOWNLOAD_FILE https://example.com/file.txt`                      | Downloads a file from the internet. **Requires WiFi connection.** |
 | **UPLOAD_FILE**   | `UPLOAD_FILE FILE_DIR_ON_SD DIRECT_UPLOAD_FIELD_URL_TO_UPLOAD_TO` | Uploads a file to a server. **Requires WiFi connection.**     |
 
+| **Line** | **Command / Code**                                  | **Explanation**                                                                                                                                                                                                 |
+| -------- | --------------------------------------------------- | --------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| 1        | `VAR prefix="ID-"`                                  | Declares a variable named **`prefix`** and assigns it the string value `"ID-"`. This will be used as a prefix for generated IDs.                                                                                |
+| 2        | `VAR start=0`                                       | Declares a variable **`start`** with the numeric value **0**. This is the starting value for the loop counter.                                                                                                  |
+| 3        | `VAR end=50`                                        | Declares a variable **`end`** with the numeric value **50**. This is the upper limit for the loop.                                                                                                              |
+| 4        | `VAR pad=4`                                         | Declares a variable **`pad`** with the value **4**, meaning numbers will be padded with zeros up to 4 digits (e.g., `0005`).                                                                                    |
+| 6        | `FOR i FROM ${start} TO ${end} STEP 5`              | Begins a **for loop**. The variable **`i`** starts from the value of `${start}` (0) and increases by **5** each iteration until it reaches `${end}` (50).                                                       |
+| 7        | `STRING ${prefix}${i.toString().padStart(pad,"0")}` | Constructs a string that combines the prefix (`"ID-"`) with the current loop index **`i`**, converted to a string and padded with zeros to length **4**. Example outputs: `ID-0000`, `ID-0005`, `ID-0010`, etc. |
+| 8        | `ENTER`                                             | Simulates pressing the **Enter** key — often used in automation scripts (like AutoHotkey or UI.Vision RPA) to move to the next line or submit the value.                                                        |
+| 9        | `ENDFOR`                                            | Marks the **end of the FOR loop**. After this point, the script continues normally.                                                                                                                             |
+| 11       | `IF ${end} > 50`                                    | Starts a conditional block: checks if the value of **`end`** is greater than 50. If true, executes the next commands inside the block.                                                                          |
+| 12       | `STRING "Done past 50"`                             | Outputs the string `"Done past 50"`. This only happens if the `IF` condition is true.                                                                                                                           |
+| 13       | `ENTER`                                             | Again, simulates pressing **Enter** (e.g., to confirm or move to a new line).                                                                                                                                   |
+| 14       | `ENDIF`                                             | Marks the **end of the IF statement**.                                                                                                                                                                          |
+
+EXAMPLE:
+put this in an table and explain the commands
+
+`VAR prefix="ID-"`
+`VAR start=0`
+`VAR end=50`
+`VAR pad=4`
+
+`FOR i FROM ${start} TO ${end} STEP 5`
+  `STRING ${prefix}${i.toString().padStart(pad,"0")}`
+  `ENTER`
+`ENDFOR`
+
+`IF ${end} > 50`
+  `STRING "Done past 50"`
+  `ENTER`
+`ENDIF`
 
 
 IDEA: BLUETOOTH DEVICE DETECTION (DETECT WHEN AN BLEUTOOTH DEVICE IS ONLINE)
