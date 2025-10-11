@@ -142,9 +142,6 @@ These variables can be used to trigger actions based on client connectivity stat
 | 14       | `ENDIF`                                             | Marks the **end of the IF statement**.                                                                                                                                                                          |
 
 EXAMPLE:
-put this in an table and explain the commands
-
-put this in an table and explain the commands
 
 ```VAR prefix="ID-"
 VAR start=0
@@ -160,7 +157,6 @@ IF ${end} > 50
   STRING "Done past 50"
   ENTER
 ENDIF
-
 ```
 
-IDEA: BLUETOOTH DEVICE DETECTION (DETECT WHEN AN BLEUTOOTH DEVICE IS ONLINE)
+ANOTHER IDEA: BLUETOOTH DEVICE DETECTION (DETECT WHEN AN BLEUTOOTH DEVICE IS ONLINE)
