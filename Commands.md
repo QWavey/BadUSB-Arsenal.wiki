@@ -144,20 +144,22 @@ These variables can be used to trigger actions based on client connectivity stat
 EXAMPLE:
 put this in an table and explain the commands
 
-`VAR prefix="ID-"`
-`VAR start=0`
-`VAR end=50`
-`VAR pad=4`
+put this in an table and explain the commands
 
-`FOR i FROM ${start} TO ${end} STEP 5`
-  `STRING ${prefix}${i.toString().padStart(pad,"0")}`
-  `ENTER`
-`ENDFOR`
+```VAR prefix="ID-"
+VAR start=0
+VAR end=50
+VAR pad=4
 
-`IF ${end} > 50`
-  `STRING "Done past 50"`
-  `ENTER`
-`ENDIF`
+FOR i FROM ${start} TO ${end} STEP 5
+  STRING ${prefix}${i.toString().padStart(pad,"0")}
+  ENTER
+ENDFOR
+
+IF ${end} > 50
+  STRING "Done past 50"
+  ENTER
+ENDIF```
 
 
 IDEA: BLUETOOTH DEVICE DETECTION (DETECT WHEN AN BLEUTOOTH DEVICE IS ONLINE)
