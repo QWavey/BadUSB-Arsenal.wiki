@@ -176,3 +176,34 @@ ANOTHER IDEA: BLUETOOTH DEVICE DETECTION (DETECT WHEN AN BLEUTOOTH DEVICE IS ONL
 | DISPLAY_IMAGE  | DISPLAY_IMAGE CONTENT="Hello.png" | Show an image on attached display.                 |
 | DISPLAY_VIDEO  | DISPLAY_VIDEO CONTENT="Hello.mp4" | Show a video on attached display.                  |
 | PLAY_MUSIC     | PLAY_MUSIC="sound.mp3"            | Play a music file.                                 |
+
+| **Category**          | **Command / Keyword**      | **Description / Notes**                                              |
+| --------------------- | -------------------------- | -------------------------------------------------------------------- |
+| **Variables**         | VAR                        | Declares a variable. Must use `$` when referencing it.               |
+|                       | $Test                      | Example of using a variable after declaration.                       |
+| **Functions**         | FUNCTION NAME()            | Starts a function definition.                                        |
+|                       | END_FUNCTION               | Ends a function definition.                                          |
+|                       | NAME()                     | Calls a function.                                                    |
+| **LED / RGB Control** | LED_R                      | Red LED.                                                             |
+|                       | LED_G                      | Green LED.                                                           |
+|                       | LED_B                      | Blue LED.                                                            |
+|                       | LED_Y                      | Yellow LED.                                                          |
+|                       | LED_W                      | White LED.                                                           |
+|                       | LED_O                      | Orange LED.                                                          |
+|                       | LED_P                      | Purple / Pink LED.                                                   |
+|                       | LED_C                      | Cyan LED.                                                            |
+|                       | LED_M                      | Magenta LED.                                                         |
+|                       | LED_IR                     | Infrared LED.                                                        |
+|                       | LED_UV                     | Ultraviolet LED.                                                     |
+|                       | LED_A                      | Amber LED.                                                           |
+|                       | LED_V                      | Violet LED.                                                          |
+|                       | BLINK_LED_<COLOR>          | Blinks the LED in specified color. Can add delay: `BLINK_LED_V 200`. |
+|                       | LED_STOP                   | Stops any blinking LED.                                              |
+| **Button Commands**   | IF_BUTTON_WAS_PRESSED      | Trigger a payload or action when button is pressed.                  |
+|                       | IF_BUTTON_WAS_HOLD         | Trigger a payload or action while button is held.                    |
+|                       | IF_BUTTON_WAS_HOLD_RELEASE | Trigger a payload or action when a long press is released.           |
+|                       | RUN_PAYLOAD                | Executes a payload (used with `IF_BUTTON_WAS_PRESSED`).              |
+|                       | SET_BUTTON_PIN             | Assigns a GPIO pin to the button.                                    |
+|                       | SET_BUTTON_PIN2            | Assigns a second GPIO pin to the button (optional).                  |
+|                       | SET_BUTTON_PIN3            | Assigns a third GPIO pin (optional).                                 |
+|                       | SET_BUTTON_PIN4            | Assigns a fourth GPIO pin (optional).                                |
