@@ -45,6 +45,8 @@ ALMOST ALL COMMANDS WITH "✅" ARE COMPLETED AND INTEGRATED IN THE SCRIPT. THE R
 | **Math Ops**              | `VAR1=5` + `VAR2=3` → `VAR1+VAR2=8` | Supports + - × ÷           |
 | **Variables**             | `VAR myVar=Hello`                   | Define and reuse variables |
 | **Self-Destruct**         | `SELFDESTRUCT password`             | Erases firmware            |
+| **Boolean-Variables**      IN WORK
+
 
 
 ## WiFi Automation
