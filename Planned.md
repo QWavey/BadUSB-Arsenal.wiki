@@ -100,6 +100,12 @@ Maybe Screen sharing
 
 keylogging?
 
+
+Connect to wifi if possible
+
+run when connected to wifi
+
+
 **Notes**
 
 All file commands should support both SD Card and internal storage paths.
