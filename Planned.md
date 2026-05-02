@@ -93,6 +93,13 @@ Example (UI idea):
 
 🐇 Run Script
 
+
+An ETHERNET / LAN Support for modules
+
+Maybe Screen sharing
+
+keylogging?
+
 **Notes**
 
 All file commands should support both SD Card and internal storage paths.
