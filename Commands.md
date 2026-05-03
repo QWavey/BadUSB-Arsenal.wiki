@@ -193,3 +193,8 @@ ANOTHER IDEA: BLUETOOTH DEVICE DETECTION (DETECT WHEN AN BLEUTOOTH DEVICE IS ONL
 |                       | IF_BUTTON_WAS_HOLD_RELEASE                                                                              | Trigger action on long press release.             |
 |                       | RUN_PAYLOAD                                                                                             | Execute payload.                                  |
 |                       | SET_BUTTON_PIN / PIN2 / PIN3 / PIN4                                                                     | Assign GPIO pins to the button.                   |
+
+
+
+
+PLANNED: ESP LIGHT VERSION WEHRE THE HTML IS BAKED IN THE ESP FIRMWARE NOT REQUIRING A SD CARD.
